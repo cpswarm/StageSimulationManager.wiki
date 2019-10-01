@@ -1,4 +1,4 @@
-## Configuration
+## Configuration of StageSimulationManager
 
 Go to project `it.ismb.pert.cpswarm.simulation.stage`
 *  **stageManager.bndrun**   
