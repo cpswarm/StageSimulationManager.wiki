@@ -2,7 +2,7 @@
 
 *  ***Way1:*** Run the `stageManager.bndrun` in the project folder from terminal, or with the `-D` option
    ``` bash
-   $ bnd package stageManger.bndrun
+   $ bnd package stageManager.bndrun
    $ java -jar stageManager.jar
    ```
 *  ***Way2:*** Run the `stageManager.bndrun` in Eclipse
