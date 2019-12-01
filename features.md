@@ -1,14 +1,14 @@
 Runnig the Stage SM, you can input `g! help` command in Felix GoGo shell to see the following ROS commands embeded:
 
-    ``` bash
+``` bash
     ros:catkinBuild             # arguments: (String rosWorkspace, String pkg, String node, String... parameters)
     ros:roslaunch               # arguments: (String rosWorkspace, String pkg, String node, String... parameters)
     ros:rosrun                  # arguments: (String workspace, String pkg, String node, String... parameters)
-    ```
+```
 
 exposed by **be.iminds.iot.ros.api** and 
 
-    ``` bash
+``` bash
     ros:env                # list ROS Environments including the ROS_MASTER_URI
     ros:nodes              # list all active nodes when Ros master is running
     ros:provider           # list all active providers when Ros master is running
@@ -16,7 +16,7 @@ exposed by **be.iminds.iot.ros.api** and
     ros:services           # list all active services when Ros master is running
     ros:subscribers        # list all active subscribers when Ros master is running
     ros:topics             # list all active topics when Ros master is running
-    ```
+ ```
 
 exposed by **be.iminds.iot.ros.core**.
 
