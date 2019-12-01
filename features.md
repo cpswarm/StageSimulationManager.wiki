@@ -5,7 +5,9 @@ Runnig the Stage SM, you can input `g! help` command in Felix GoGo shell to see 
     ros:roslaunch               # arguments: (String rosWorkspace, String pkg, String node, String... parameters)
     ros:rosrun                  # arguments: (String workspace, String pkg, String node, String... parameters)
     ```
+
 exposed by **be.iminds.iot.ros.api** and 
+
     ``` bash
     ros:env                # list ROS Environments including the ROS_MASTER_URI
     ros:nodes              # list all active nodes when Ros master is running
@@ -15,6 +17,7 @@ exposed by **be.iminds.iot.ros.api** and
     ros:subscribers        # list all active subscribers when Ros master is running
     ros:topics             # list all active topics when Ros master is running
     ```
+
 exposed by **be.iminds.iot.ros.core**.
 
 The ROS commands are composed of two parts that are separated by a colon: <Command_Scope>:<Command_Function>, when two command functions have the same name, but different scope names, you have to specify the Command_Scope.
