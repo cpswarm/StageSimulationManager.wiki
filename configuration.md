@@ -22,7 +22,7 @@ Go to project `it.ismb.pert.cpswarm.simulation.stage`
         maxNumber.carts=5,\                         # The total number of carts to be scouted, used by fitness function
         fitness.function=fitness.py,\               # The name of the fitness function script
         launch.file=stage_complete.launch,\         # The launch file in the simulation
-	ros.master.uri=http://localhost:11311,\     # It is used to manually indicate the Ros environment variable in case the user doesn't set it during the Ros installation
+	    ros.master.uri=http://localhost:11311,\     # It is used to manually indicate the Ros environment variable in case the user doesn't set it during the Ros installation
 	    Manager.config.file.manager.xml=resources/manager.xml,\     # Specify the location of the configuration file of the Gazebo simulation manager
 	    javax.net.ssl.trustStorePassword=changeit,\
 	    javax.net.ssl.trustStore=/usr/lib/jvm/java-1.8.0-openjdk-amd64/jre/lib/security/cacerts,\                 # Replace path of the JDK with the user's value in real use case
